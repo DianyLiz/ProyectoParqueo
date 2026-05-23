@@ -33,7 +33,6 @@ let vehiculo3 = Vehiculo(
     tipo: "Camioneta"
 )
 
-// Ingresar vehículos
 parqueo.ingresarVehiculo(
     vehiculo: vehiculo1,
     horaEntrada: 8
@@ -48,7 +47,6 @@ parqueo.ingresarVehiculo(
 
 print("")
 
-// Intentar ingresar vehículo repetido
 parqueo.ingresarVehiculo(
     vehiculo: vehiculo1,
     horaEntrada: 10
@@ -62,12 +60,10 @@ parqueo.retirarVehiculo(
 
 print("")
 
-// Mostrar vehículos dentro
 parqueo.mostrarVehiculosDentro()
 
 print("")
 
-// Reportes
 let reporte = ReporteParqueo(parqueo: parqueo)
 
 reporte.mostrarEspaciosDisponibles()
